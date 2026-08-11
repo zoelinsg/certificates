@@ -6,3 +6,4 @@
 - **[Code Vipassana Season 15: Agentic Data Cloud in Action & Evaluation](https://drive.google.com/file/d/1D8h_YOqgaayiQBTo-WcfRsJUFT3q3rlN/view?usp=sharing)**
 
 - **[Google for Developers PromptWars Virtual — Challenge 1](https://drive.google.com/file/d/1_Dqo3dyGkBE4AXPR6gnpLD_Dq7t48HS9/view?usp=drive_link)**
+- **[Google for Developers PromptWars Virtual — Challenge 2](https://drive.google.com/file/d/14w06MPbjTXkBui6mfFXavMXMwku1K8Di/view?usp=drive_link)**
